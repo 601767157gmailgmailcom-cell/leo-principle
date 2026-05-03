@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leo的人生准则 | 幸福六边形</title>
+    <meta
+      name="description"
+      content="Leo的人生准则：以幸福六边形为坐标，认真生活、持续探索、长期投资、守住底线。"
+    />
+    <link rel="preload" as="image" href="./assets/life-compass-hero.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <button class="brand view-trigger" type="button" data-view="home" aria-label="Leo的人生准则首页">
+        <span class="brand-mark">L</span>
+        <span>Leo Principle</span>
+      </button>
+      <nav class="nav-links" aria-label="页面导航">
+        <button class="home-bubble view-trigger" type="button" data-view="home" aria-label="回到主页">
+          <span aria-hidden="true">↩</span>
+        </button>
+        <button class="view-trigger" type="button" data-view="freedom">六个自由度</button>
+        <button class="view-trigger" type="button" data-view="principles">准则</button>
+        <button class="view-trigger" type="button" data-view="realm">境界</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero view-panel is-active" data-panel="home" aria-labelledby="hero-title">
+        <picture class="hero-media" aria-hidden="true">
+          <img src="./assets/life-compass-hero.png" alt="" />
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Leo的人生准则 principle</p>
+          <h1 id="hero-title">人生自由度入口</h1>
+          <p class="hero-copy">选择一个入口，进入 Leo 的人生准则系统。</p>
+          <div class="hero-actions" aria-label="核心入口">
+            <button class="secondary-action view-trigger" type="button" data-view="freedom">查看幸福六边形</button>
+            <button class="primary-action view-trigger" type="button" data-view="principles">阅读 33 条准则</button>
+            <button class="secondary-action view-trigger" type="button" data-view="realm">进入境界</button>
+          </div>
+          <div class="hero-note" aria-label="页面提示">
+            <span>6 个自由度</span>
+            <span>33 条准则</span>
+            <span>从选择开始</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="freedom-section view-panel" id="freedom" data-panel="freedom" aria-labelledby="freedom-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Six Degrees of Life Freedom</p>
+          <h2 id="freedom-title">幸福六边形</h2>
+          <p>
+            六个维度彼此支撑：健康是底座，财富给选择权，经历体验扩展生命宽度，
+            幸福感与快乐让过程有温度，内心充实让一切有根。
+          </p>
+        </div>
+
+        <div class="hex-layout">
+          <div class="hex-visual" aria-label="幸福六边形示意图">
+            <div class="hex-ring">
+              <span style="--i: 0">健康</span>
+              <span style="--i: 1">财富</span>
+              <span style="--i: 2">经历体验</span>
+              <span style="--i: 3">幸福感</span>
+              <span style="--i: 4">心情快乐</span>
+              <span style="--i: 5">内心充实</span>
+              <div class="hex-core">
+                <b>整体幸福</b>
+                <small>Balance first</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="freedom-grid">
+            <article>
+              <h3>健康</h3>
+              <p>让身体成为长期行动的资产，保持阳光，减少焦虑对生活的侵蚀。</p>
+            </article>
+            <article>
+              <h3>财富</h3>
+              <p>工作是增长本金的一段路，投资、决策和资产才是通往自由的系统。</p>
+            </article>
+            <article>
+              <h3>经历体验</h3>
+              <p>短期利益不是唯一答案，丰富阅历会让人生这本书更有厚度。</p>
+            </article>
+            <article>
+              <h3>幸福感</h3>
+              <p>以终为始，守住大方向，同时不牺牲当下真实拥有的美好时光。</p>
+            </article>
+            <article>
+              <h3>心情快乐</h3>
+              <p>拒绝无意义消耗，远离垃圾情绪，把注意力交给影响圈内的行动。</p>
+            </article>
+            <article>
+              <h3>内心充实</h3>
+              <p>坚持自己，不和别人比较，在持续探索里找到生命最本真的意义。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="principles-section view-panel" id="principles" data-panel="principles" aria-labelledby="principles-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Operating System</p>
+          <h2 id="principles-title">33 条人生准则</h2>
+          <p>这些准则不是口号，而是一套面对选择、关系、财富、成长和生活状态的个人操作系统。</p>
+        </div>
+
+        <div class="filter-bar" aria-label="准则分类筛选">
+          <button class="filter active" type="button" data-filter="all">全部</button>
+          <button class="filter" type="button" data-filter="mindset">心态</button>
+          <button class="filter" type="button" data-filter="action">行动</button>
+          <button class="filter" type="button" data-filter="wealth">财富</button>
+          <button class="filter" type="button" data-filter="relation">关系</button>
+          <button class="filter" type="button" data-filter="growth">成长</button>
+          <button class="filter" type="button" data-filter="life">生活</button>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card" data-category="mindset">
+            <span>01</span>
+            <h3>保持阳光</h3>
+            <p>保持阳光，积极角度看待问题，不要去纠结于小问题的得失。</p>
+          </article>
+          <article class="principle-card" data-category="life">
+            <span>02</span>
+            <h3>丰富阅历</h3>
+            <p>丰富阅历，增强人生体验的经历重于短期利益。</p>
+          </article>
+          <article class="principle-card" data-category="mindset">
+            <span>03</span>
+            <h3>坚持自己</h3>
+            <p>坚持自己，不要和其他人去比较，要做到自己内心充实。</p>
+          </article>
+          <article class="principle-card" data-category="action">
+            <span>04</span>
+            <h3>学会拒绝</h3>
+            <p>学会拒绝，如果从一开始就觉得不想去做的事情，而且对于长远目标没有意义，那么可以拒绝接受。</p>
+          </article>
+          <article class="principle-card" data-category="action">
+            <span>05</span>
+            <h3>以终为始</h3>
+            <p>以终为始，从长远结果的角度去看待问题。掌握好大方向，不要拘泥于一城一池的得失。</p>
+          </article>
+          <article class="principle-card" data-category="relation">
+            <span>06</span>
+            <h3>善待他人</h3>
+            <p>善待他人，在力所能及的范围内尽量帮助其他人。但是不要做滥好人，知道自己的底线在哪里。</p>
+          </article>
+          <article class="principle-card" data-category="mindset">
+            <span>07</span>
+            <h3>放弃焦虑</h3>
+            <p>放弃焦虑，不要被焦虑的心情影响到正常的生活，要记住最坏的结果并不一定发生，就算发生了也不一定就没有解决途径，在影响圈范围内做到最好，静待结果就可以了。</p>
+          </article>
+          <article class="principle-card" data-category="wealth">
+            <span>08</span>
+            <h3>投资，投资，投资</h3>
+            <p>投资，投资，投资，记住人生不是只有卖出时间去交换金钱。也可以用自己的决策和资产进行财富的增值。为了财富自由前期增长本金而工作，而不是为了工作而工作。</p>
+          </article>
+          <article class="principle-card" data-category="growth">
+            <span>09</span>
+            <h3>谦虚谨慎</h3>
+            <p>谦虚谨慎，不要总去感动了自己，却无人认可，要做一些实际有意义的事情，从心底里让他人尊重你。</p>
+          </article>
+          <article class="principle-card" data-category="relation">
+            <span>10</span>
+            <h3>守住底线</h3>
+            <p>守住底线，如果其他人触及你的底线or原则。那么要严肃反击，不能让人任意拿捏，因为这也是更多的其他人对待你的方式。</p>
+          </article>
+          <article class="principle-card" data-category="action">
+            <span>11</span>
+            <h3>关注自身</h3>
+            <p>关注自身，专注于影响圈的范围内去行动，不要总去在无能为力的关注圈范围内杞人忧天。</p>
+          </article>
+          <article class="principle-card" data-category="relation">
+            <span>12</span>
+            <h3>智慧待人</h3>
+            <p>智慧待人，不是所有人的认知都能理性与你沟通，所以要学会smart与人沟通，对待低认知人群，要让其满意而不是怒怼他们，这样能减少大量不必要的麻烦。你不是不如他们而是不想在他们身上浪费一秒的时间去改变他们。</p>
+          </article>
+          <article class="principle-card" data-category="action">
+            <span>13</span>
+            <h3>及时行动</h3>
+            <p>及时行动，不要期待问题自动消失，要积极主动的去面对问题解决问题，例如股票在跌，要及时做出自己的判断和决策。不要去做无谓的等待。</p>
+          </article>
+          <article class="principle-card" data-category="life">
+            <span>14</span>
+            <h3>认真生活</h3>
+            <p>认真生活，人生短暂，每一天都值得投入最大的热情快乐的度过，不要为了久远未来的某一个时刻的快乐而放弃了现在拥有的美好时光。</p>
+          </article>
+          <article class="principle-card" data-category="mindset">
+            <span>15</span>
+            <h3>保持清醒</h3>
+            <p>保持清醒，人生追求的是整体幸福感的最大化，不是某一个维度。不要为了某一个片面，放弃了整体，</p>
+          </article>
+          <article class="principle-card" data-category="action">
+            <span>16</span>
+            <h3>保持警惕</h3>
+            <p>保持警惕，不要做无用功的事情，要注意目标的本质而不是盲目努力。</p>
+          </article>
+          <article class="principle-card" data-category="growth">
+            <span>17</span>
+            <h3>延迟满足</h3>
+            <p>延迟满足，我们耗费大量的努力和拼搏骑自行车到了一个小山坡，如果一路冲下去，很舒服也很容易短期满足，但是如果只图一时快乐而忘记了未来的拼搏方向，那就前功尽弃了，要知道自己想要的目的地在哪里，沿途的风景也值得欣赏。</p>
+          </article>
+          <article class="principle-card" data-category="life">
+            <span>18</span>
+            <h3>人生是一场旅行</h3>
+            <p>人生是一场旅行，如果仅仅是一次出差，那么沿途的风景就无意义，但是旅行的意义在于探索未知以及共同的回忆，和在意的人坚持下去追寻生命的意义。</p>
+          </article>
+          <article class="principle-card" data-category="growth">
+            <span>19</span>
+            <h3>持续探索</h3>
+            <p>持续探索，人生永远有新鲜的事情，有趣的朋友，未知的领域，世界也从来不是一成不变，探索自己真正的内心，追求人生最本真的意义。</p>
+          </article>
+          <article class="principle-card" data-category="life">
+            <span>20</span>
+            <h3>写自己的书</h3>
+            <p>如果人生是一本书，那么你想要怎么写，多一些经历，无论好坏，其实都是丰富人生体验不同的一部分。在老了的时候，夜深人静的时候，自己在心里面不会犹豫后悔就足够了，每个人都是不同的书。</p>
+          </article>
+          <article class="principle-card" data-category="life">
+            <span>21</span>
+            <h3>专注体验</h3>
+            <p>当你足够专注，认真的时候才会感受到一些普普通通的体验其实也是非常难得的享受，把握生命中的每一分钟，认真生活，不是只有把音乐设备都凑齐了才能体验音乐的魅力</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="realm-section view-panel" id="realm" data-panel="realm" aria-labelledby="realm-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Higher Level</p>
+          <h2 id="realm-title">境界：从努力到系统</h2>
+          <p>后 12 条更像人生升级策略：看见差异、重视过程、建立声誉、选择环境，并让自己持续迭代。</p>
+        </div>
+
+        <div class="timeline">
+          <article>
+            <span>22</span>
+            <h3>让速度显现差异</h3>
+            <p>天赋和个人成就的差异，在很多时候是没到那个程度的，就像限速50的公路，卡车和轿车是同样的速度，但是如果到了150，200或者240的时候，差距就能体现出来了</p>
+          </article>
+          <article>
+            <span>23</span>
+            <h3>重视过程，享受过程</h3>
+            <p>重视过程，享受过程</p>
+          </article>
+          <article>
+            <span>24</span>
+            <h3>冷静应对挑战</h3>
+            <p>如果有一些质疑和挑战，那么冷静应对，找到问题点想办法去解决</p>
+          </article>
+          <article>
+            <span>25</span>
+            <h3>建立 reputation</h3>
+            <p>建立个人的reputation，个人branding很重要，一步一步来，把事情做好，让自己维持在一个恒定的水准</p>
+          </article>
+          <article>
+            <span>26</span>
+            <h3>重视机会成本</h3>
+            <p>机会成本很重要，远超其他的一切，谨慎把握，慎重选择，不要徘徊犹豫</p>
+          </article>
+          <article>
+            <span>27</span>
+            <h3>向往更好状态</h3>
+            <p>无论处于什么样的生活状态，都要坚持向往更好的状态，不能懈怠松懈，不能乱乱糟糟，</p>
+          </article>
+          <article>
+            <span>28</span>
+            <h3>拒绝仰卧起坐式努力</h3>
+            <p>不能隔一段时间就努力一下然后陷入僵局，再努力一段时间又停滞不前，仰卧起坐式的努力毫无意义，要做到持之以恒</p>
+          </article>
+          <article>
+            <span>29</span>
+            <h3>在群体中体现价值</h3>
+            <p>人不是脱离社会独立存在的，人的价值也是在群体里被体现的，梵高在没出名的时候一直被认为是失败者，要坚定自己的价值并且展示出来</p>
+          </article>
+          <article>
+            <span>30</span>
+            <h3>主动寻找更好的环境</h3>
+            <p>人需要向周边环境的更好的人学习，补充自己，所以自己要主动的去搜寻更好的环境，不要躺在舒适区泥沼里抱怨，这里面没有人错了，只是大家的人生方向和目标不同。</p>
+          </article>
+          <article>
+            <span>31</span>
+            <h3>快速迭代</h3>
+            <p>快速迭代，相比纠结慢慢的把前阶段做好，不如快速迭代到高级，这样可以从高层级碾压下来，比如同样学某一个课程，可以快速学完再来第二遍，这样会比一直卡在初始阶段想要力求完美的人多了更多的potential，甚至可以直接开始另一个topic</p>
+          </article>
+          <article>
+            <span>32</span>
+            <h3>阶段性升级工具库</h3>
+            <p>快速迭代的新思考，人生不同阶段也有不同的需求，职业早期，什么都不会，越努力学的越多越快，越有成绩，但是到了职业中期，已经边际效应递减了开始受到了启发，有些人没那么努力却成果更好，因为选对了方向和工具，职场后期，可能就是已经建立起来一套完整的高效率行为模式已经工具库，针对不同情况可以拿来就用，不需要重新构建，并且已经在对的道路上开始奔跑了</p>
+          </article>
+          <article>
+            <span>33</span>
+            <h3>主动甄别朋友圈</h3>
+            <p>对待朋友圈不能被动接受工作环境之类的带来的人群，要主动甄别，遇到垃圾人要趁早切断以防止被影响拉低情绪，要主动接触优秀的人</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Leo的人生准则 principle</p>
+      <p>认真生活，持续探索，守住方向。</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
